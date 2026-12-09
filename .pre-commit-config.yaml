@@ -16,7 +16,7 @@ repos:
           - "sqlalchemy[asyncio]>=2.1.9"
           - "aiosqlite>=0.22.1"
           - "markdown-it-py>=4.3.0"
-          - "fastapi>=0.165.0"
+          - "fastapi>=0.165.1"
           - "python-multipart>=0.0.34"
           - "dulwich>=1.2.22"
           - "a2wsgi>=1.10.10"
