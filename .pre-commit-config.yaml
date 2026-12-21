@@ -13,10 +13,10 @@ repos:
         files: ^src/
         additional_dependencies:
           - "types-PyYAML"
-          - "sqlalchemy[asyncio]>=2.1.9"
+          - "sqlalchemy[asyncio]>=2.1.10"
           - "aiosqlite>=0.22.1"
-          - "markdown-it-py>=4.3.0"
-          - "fastapi>=0.165.1"
-          - "python-multipart>=0.0.34"
+          - "markdown-it-py>=4.4.0"
+          - "fastapi>=0.168.3"
+          - "python-multipart>=0.0.36"
           - "dulwich>=1.2.22"
-          - "a2wsgi>=1.10.10"
+          - "a2wsgi>=1.10.11"
